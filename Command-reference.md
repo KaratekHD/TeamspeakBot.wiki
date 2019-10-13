@@ -1,0 +1,12 @@
+Here is a list of all known commands:
+* [say](https://github.com/KaratekHD/TeamspeakBot/wiki/the-'say'-command)
+* [ls](https://github.com/KaratekHD/TeamspeakBot/wiki/the-'ls'-command)
+* [kick](https://github.com/KaratekHD/TeamspeakBot/wiki/the-'kick'-command)
+* [info](https://github.com/KaratekHD/TeamspeakBot/wiki/displaying-user-informations-with-the-'info'-command)
+* [select](https://github.com/KaratekHD/TeamspeakBot/wiki/Selecting-a-client-with-the-'select'-command)
+* [addsgroup](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'addsgroup'-and-'delsgroup'-commands)
+* [delsgroup](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'addsgroup'-and-'delsgroup'-commands)
+* [cgroups](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'cgroups'-and-the-'sgroups'-command)
+* [sgroups](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'cgroups'-and-the-'sgroups'-command)
+* [about](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'license'-and-'about'-commands)
+* [license](https://github.com/KaratekHD/TeamspeakBot/wiki/The-'license'-and-'about'-commands)
