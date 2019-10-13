@@ -25,4 +25,4 @@ If the bot doesn't work, try deleting the file 'host.properties'.
 [11:09:49] Connecting to gamelts.nitrado.net with queryusername botti...
 [11:09:51] Connected successfully!
 ```
-Now continue with 'first steps'.
+Now continue with [the basics](https://github.com/KaratekHD/TeamspeakBot/wiki/the-basics).
